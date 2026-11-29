@@ -45,6 +45,7 @@ import Rot13Tool from '@/components/dev-tools/Rot13Tool';
 import IsbnTool from '@/components/dev-tools/IsbnTool';
 import TextRepeaterTool from '@/components/dev-tools/TextRepeaterTool';
 import CcValidatorTool from '@/components/dev-tools/CcValidatorTool';
+import RoutingNumberTool from '@/components/dev-tools/RoutingNumberTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -236,6 +237,8 @@ export default async function ToolPage({ params }) {
             <TextRepeaterTool lang={locale} />
           ) : tool.customComponent.startsWith('ccvalidator-') ? (
             <CcValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('routingnumber-') ? (
+            <RoutingNumberTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
