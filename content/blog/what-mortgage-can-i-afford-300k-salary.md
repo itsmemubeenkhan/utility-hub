@@ -106,7 +106,7 @@ Yes, with 20% down - the frontier finally falls. The $1.25M house that was $54.0
 | 10% ($125,000) | $1,125,000 | $7,110.77 | $500 | $515.63 | $8,126.39 | $1,126.39 over |
 | 20% ($250,000) | $1,000,000 | $6,320.68 | $500 | $0 | $6,820.68 | $179.32 under |
 
-With 20% down, the $1,250,000 home runs $179.32 a month under the guideline, a swing of $233.33 from the $290K rung. That matches the series prediction: a $290K salary needed roughly $292,000 to afford it, and $300K clears it. The next frontier, a $1,300,000 home with 20% down, costs $7,073.51 a month and needs roughly a **$303,000 salary** - just $73.51 over your budget today.
+With 20% down, the $1,250,000 home runs $179.32 a month under the guideline, a swing of $233.33 from the $290K rung. That matches the series prediction: a $290K salary needed roughly $292,000 to afford it, and $300K clears it. The next frontier, a $1,300,000 home with 20% down, costs $7,073.51 a month and needs roughly a **$303,000 salary** - just $73.51 over your budget today. On a $310K salary it fits by $159.83 a month: [what mortgage can I afford on a $310K salary](/blog/what-mortgage-can-i-afford-310k-salary).
 
 ## If you have other debts
 
