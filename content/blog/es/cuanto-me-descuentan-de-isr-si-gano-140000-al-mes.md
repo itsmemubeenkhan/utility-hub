@@ -37,9 +37,9 @@ Cálculo con el sueldo bruto como base gravable y la tarifa mensual del artícul
 | $120,000 | **$30,007.87** | **$89,992.13** | 25.01% |
 | $130,000 | **$33,207.87** | **$96,792.13** | 25.54% |
 | $140,000 | **$36,407.87** | **$103,592.13** | 26.01% |
-| $150,000 | **$39,770.25** | **$110,229.75** | 26.51% |
-| $160,000 | **$43,170.25** | **$116,829.75** | 26.98% |
-| $170,000 | **$46,570.25** | **$123,429.75** | 27.39% |
+| $150,000 | **$39,770.26** | **$110,229.74** | 26.51% |
+| $160,000 | **$43,170.26** | **$116,829.74** | 26.98% |
+| $170,000 | **$46,570.26** | **$123,429.74** | 27.39% |
 
 El valor de $10,000 incluye el subsidio para el empleo de $535.65: la tarifa sola da $729.02 y el subsidio lo baja a $193.37. A partir de $12,000 el subsidio ya no aplica, porque el tope es de $11,492.66 al mes. Si quieres el neto completo con todas las deducciones, revisa [cómo calcular tu salario neto](/es/blog/como-calcular-tu-salario-neto).
 
@@ -53,7 +53,7 @@ Con $140,000 caes en el renglón 9 de la tarifa: límite inferior $106,410.51, c
 
 Tu tasa marginal es 32%, pero tu tasa efectiva es solo 26.01% porque la mayor parte de tu sueldo ya viene gravada en los renglones anteriores, y eso está incluido en la cuota fija. Nadie paga su tasa marginal sobre todo el sueldo. En un año, ese mismo sueldo paga **$436,894.44 de ISR** (12 por $36,407.87), antes del ajuste anual.
 
-Y aquí está el dato que hace único a este sueldo: el renglón 9 termina en $141,880.66. Con $150,000 ya caes en el renglón 10, donde el límite inferior es $141,880.67, la cuota fija $37,009.68 y la tasa 34%: el ISR sería de $39,770.25, con una tasa efectiva de 26.51%. Con $160,000 llega a $43,170.25 (26.98%) y con $170,000 a $46,570.25 (27.39%).
+Y aquí está el dato que hace único a este sueldo: el renglón 9 termina en $141,880.66. Con [$150,000](/es/blog/cuanto-me-descuentan-de-isr-si-gano-150000-al-mes) ya caes en el renglón 10, donde el límite inferior es $141,880.67, la cuota fija $37,009.69 y la tasa 34%: el ISR sería de $39,770.26, con una tasa efectiva de 26.51%. Con $160,000 llega a $43,170.26 (26.98%) y con $170,000 a $46,570.26 (27.39%).
 
 ## Tu neto real: ISR más IMSS (y el tope de 25 UMA)
 
@@ -102,6 +102,6 @@ Porque tu salario base de cotización está topado en 25 UMA al día ($2,932.75 
 Unos **$18,203.94 de ISR por quincena**, que es más o menos la mitad de los $36,407.87 mensuales. A eso súmale unos $1,215.64 de IMSS por quincena, así que tu depósito quincenal es de unos $50,580.42.
 
 ### ¿Qué pasa si mi sueldo sube a más de $141,880.67?
-Entras al renglón 10 de la tarifa, donde la tasa marginal sube de 32% a 34%. Por ejemplo, con $150,000 al mes el ISR es de $39,770.25, con una tasa efectiva de 26.51%, y con $160,000 llega a $43,170.25, con una tasa efectiva de 26.98%. Si te suben a $145,000, de esos $5,000 extra solo te quedarían $3,386.24, el 67.72%, porque la mayor parte del aumento ya cae al 34%. Por eso conviene negociar parte de un aumento grande como prestaciones exentas si te deja justo arriba de ese límite.
+Entras al renglón 10 de la tarifa, donde la tasa marginal sube de 32% a 34%. Por ejemplo, con [$150,000 al mes](/es/blog/cuanto-me-descuentan-de-isr-si-gano-150000-al-mes) el ISR es de $39,770.26, con una tasa efectiva de 26.51%, y con $160,000 llega a $43,170.26, con una tasa efectiva de 26.98%. Si te suben a $145,000, de esos $5,000 extra solo te quedarían $3,386.24, el 67.72%, porque la mayor parte del aumento ya cae al 34%. Por eso conviene negociar parte de un aumento grande como prestaciones exentas si te deja justo arriba de ese límite.
 
 *Estimaciones con fines de planificación, no asesoría financiera.*
