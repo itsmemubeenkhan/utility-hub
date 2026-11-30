@@ -46,6 +46,7 @@ import IsbnTool from '@/components/dev-tools/IsbnTool';
 import TextRepeaterTool from '@/components/dev-tools/TextRepeaterTool';
 import CcValidatorTool from '@/components/dev-tools/CcValidatorTool';
 import RoutingNumberTool from '@/components/dev-tools/RoutingNumberTool';
+import SwiftBicTool from '@/components/dev-tools/SwiftBicTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -239,6 +240,8 @@ export default async function ToolPage({ params }) {
             <CcValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('routingnumber-') ? (
             <RoutingNumberTool lang={locale} />
+          ) : tool.customComponent.startsWith('swiftbic-') ? (
+            <SwiftBicTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
