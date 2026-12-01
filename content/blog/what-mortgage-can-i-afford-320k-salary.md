@@ -142,7 +142,7 @@ Not quite, at any down payment level. The $1.4M house is the new frontier at thi
 | 10% ($140,000) | $1,260,000 | $7,964.06 | $500 | $577.50 | $9,041.56 | $1,574.89 over |
 | 20% ($280,000) | $1,120,000 | $7,079.16 | $500 | $0 | $7,579.16 | $112.50 over |
 
-With 20% down, the $1,400,000 home runs only $112.50 a month over the guideline, so it is one salary rung away: roughly a **$325,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner.
+With 20% down, the $1,400,000 home runs only $112.50 a month over the guideline, so it is one salary rung away: roughly a **$325,000 salary** clears it. That rung is now live: see [what mortgage can I afford on a $330K salary](/blog/what-mortgage-can-i-afford-330k-salary), where the $1.4M house finally fits with 20% down by $120.84 a month. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner.
 
 ## If you have other debts
 
