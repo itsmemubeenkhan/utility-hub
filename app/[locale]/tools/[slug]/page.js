@@ -48,6 +48,7 @@ import CcValidatorTool from '@/components/dev-tools/CcValidatorTool';
 import RoutingNumberTool from '@/components/dev-tools/RoutingNumberTool';
 import SwiftBicTool from '@/components/dev-tools/SwiftBicTool';
 import LoanPayoffTool from '@/components/dev-tools/LoanPayoffTool';
+import SlugGeneratorTool from '@/components/dev-tools/SlugGeneratorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -245,6 +246,8 @@ export default async function ToolPage({ params }) {
             <SwiftBicTool lang={locale} />
           ) : tool.customComponent.startsWith('loanpayoff-') ? (
             <LoanPayoffTool lang={locale} />
+          ) : tool.customComponent.startsWith('sluggen-') ? (
+            <SlugGeneratorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
