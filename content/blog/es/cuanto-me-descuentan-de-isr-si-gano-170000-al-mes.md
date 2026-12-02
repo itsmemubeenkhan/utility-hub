@@ -57,7 +57,7 @@ Con $170,000 caes en el renglón 10 de la tarifa: límite inferior $141,880.67, 
 
 Tu tasa marginal es 34%, pero tu tasa efectiva es solo 27.39% porque la mayor parte de tu sueldo ya viene gravada en los renglones anteriores, y eso está incluido en la cuota fija. Nadie paga su tasa marginal sobre todo el sueldo. En un año, ese mismo sueldo paga **$558,843.12 de ISR** (12 por $46,570.26), antes del ajuste anual.
 
-Y aquí está el dato que hace tranquilo a este sueldo: el renglón 10 es muy ancho, llega hasta $425,641.99. Eso quiere decir que ya no hay otro salto de tasa hasta $425,642, donde empieza el renglón 11 al 35%. Con $180,000 el ISR es de $49,970.26 (27.76%), con $200,000 llega a $56,770.26 (28.39%) y con $250,000 a $73,770.26 (29.51%), siempre al 34% marginal. Cada peso extra que ganes de aquí en adelante se grava igual, sin sorpresas.
+Y aquí está el dato que hace tranquilo a este sueldo: el renglón 10 es muy ancho, llega hasta $425,641.99. Eso quiere decir que ya no hay otro salto de tasa hasta $425,642, donde empieza el renglón 11 al 35%. Con $180,000 el ISR es de $49,970.26 (27.76%), con $200,000 llega a $56,770.26 (28.39%) y con $250,000 a $73,770.26 (29.51%), siempre al 34% marginal. El detalle de ese sueldo está en nuestra guía de [cuánto te descuentan de ISR si ganas $180,000 al mes](/es/blog/cuanto-me-descuentan-de-isr-si-gano-180000-al-mes). Cada peso extra que ganes de aquí en adelante se grava igual, sin sorpresas.
 
 ## Tu neto real: ISR más IMSS (y el tope de 25 UMA)
 
