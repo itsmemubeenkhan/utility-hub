@@ -166,7 +166,7 @@ Not quite, at any down payment level. The $1.5M house is the new frontier at thi
 | 10% ($150,000) | $1,350,000 | $8,532.92 | $500 | $618.75 | $9,651.67 | $1,718.33 over |
 | 20% ($300,000) | $1,200,000 | $7,584.82 | $500 | $0 | $8,084.82 | $151.48 over |
 
-With 20% down, the $1,500,000 home runs only $151.48 a month over the guideline, so it is one salary rung away: roughly a **$346,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,550,000 home with 20% down would need roughly a **$357,000 salary**.
+With 20% down, the $1,500,000 home runs only $151.48 a month over the guideline, so it is one salary rung away: roughly a **$346,000 salary** clears it. That rung is now live: see [what mortgage can I afford on a $350K salary](/blog/what-mortgage-can-i-afford-350k-salary), where the $1.5M house finally fits with 20% down by $81.85 a month. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,550,000 home with 20% down would need roughly a **$357,000 salary**.
 
 ## If you have other debts
 
