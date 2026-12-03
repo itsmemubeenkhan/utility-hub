@@ -49,6 +49,7 @@ import RoutingNumberTool from '@/components/dev-tools/RoutingNumberTool';
 import SwiftBicTool from '@/components/dev-tools/SwiftBicTool';
 import LoanPayoffTool from '@/components/dev-tools/LoanPayoffTool';
 import SlugGeneratorTool from '@/components/dev-tools/SlugGeneratorTool';
+import RomanNumeralTool from '@/components/dev-tools/RomanNumeralTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -248,6 +249,8 @@ export default async function ToolPage({ params }) {
             <LoanPayoffTool lang={locale} />
           ) : tool.customComponent.startsWith('sluggen-') ? (
             <SlugGeneratorTool lang={locale} />
+          ) : tool.customComponent.startsWith('roman-') ? (
+            <RomanNumeralTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
