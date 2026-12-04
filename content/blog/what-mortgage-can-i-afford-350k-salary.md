@@ -178,7 +178,7 @@ Not quite, at any down payment level. The $1.55M house is the new frontier at th
 | 10% ($155,000) | $1,395,000 | $8,817.35 | $500 | $638.94 | $9,956.29 | $1,789.62 over |
 | 20% ($310,000) | $1,240,000 | $7,837.64 | $500 | $0 | $8,337.64 | $170.97 over |
 
-With 20% down, the $1,550,000 home runs only $170.97 a month over the guideline, so it is one salary rung away: roughly a **$357,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,600,000 home with 20% down would need roughly a **$368,000 salary**.
+With 20% down, the $1,550,000 home runs $170.97 a month over the guideline, so it is one salary rung away: roughly a **$357,000 salary** clears it. See [what mortgage can I afford on a $360K salary](/blog/what-mortgage-can-i-afford-360k-salary) for the rung where it fits. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,600,000 home with 20% down would need roughly a **$368,000 salary**.
 
 ## If you have other debts
 
@@ -282,6 +282,6 @@ No. The back-end cap with $1,500 in debts is $9,000 a month, still above your $8
 ### Is the 28/36 rule a law?
 No - it is a guideline most conventional lenders follow. FHA loans allow up to 31/43, and some lenders stretch further, but borrowing above these ratios sharply increases the risk of becoming house poor.
 
-Wondering what the rung below looks like? See [what mortgage can I afford on a $340K salary](/blog/what-mortgage-can-i-afford-340k-salary) - same math, $1,176K-$1,255K range, where a $1.45M house fit with 20% down by $101.34 a month and the $1.5M house was still $151.48 a month out of reach.
+Wondering what the rung below looks like? See [what mortgage can I afford on a $340K salary](/blog/what-mortgage-can-i-afford-340k-salary) - same math, $1,176K-$1,255K range, where a $1.45M house fit with 20% down by $101.34 a month and the $1.5M house was still $151.48 a month out of reach. The rung above is here: [what mortgage can I afford on a $360K salary](/blog/what-mortgage-can-i-afford-360k-salary) - same math, $1,250K-$1,329K range, where a $1.55M house fits with 20% down by $62.36 a month and the $1.6M house is the new frontier.
 
 *Estimates for planning only, not financial advice. Actual approval depends on your lender.*
