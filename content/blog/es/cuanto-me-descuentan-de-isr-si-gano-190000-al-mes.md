@@ -59,7 +59,7 @@ Con $190,000 caes en el renglón 10 de la tarifa: límite inferior $141,880.67, 
 
 Tu tasa marginal es 34%, pero tu tasa efectiva es solo 28.09% porque la mayor parte de tu sueldo ya viene gravada en los renglones anteriores, y eso está incluido en la cuota fija. Nadie paga su tasa marginal sobre todo el sueldo. En un año, ese mismo sueldo paga **$640,443.12 de ISR** (12 por $53,370.26), antes del ajuste anual.
 
-Y aquí está el dato que hace tranquilo a este sueldo: el renglón 10 es muy ancho, llega hasta $425,641.99. Eso quiere decir que ya no hay otro salto de tasa hasta $425,642, donde empieza el renglón 11 al 35%. Con $200,000 el ISR es de $56,770.26 (28.39%), con $250,000 llega a $73,770.26 (29.51%) y con $300,000 a $90,770.26 (30.26%), siempre al 34% marginal. Cada peso extra que ganes de aquí en adelante se grava igual, sin sorpresas.
+Y aquí está el dato que hace tranquilo a este sueldo: el renglón 10 es muy ancho, llega hasta $425,641.99. Eso quiere decir que ya no hay otro salto de tasa hasta $425,642, donde empieza el renglón 11 al 35%. Con [$200,000 el ISR es de $56,770.26 (28.39%)](/es/blog/cuanto-me-descuentan-de-isr-si-gano-200000-al-mes), con $250,000 llega a $73,770.26 (29.51%) y con $300,000 a $90,770.26 (30.26%), siempre al 34% marginal. Cada peso extra que ganes de aquí en adelante se grava igual, sin sorpresas.
 
 ## Tu neto real: ISR más IMSS (y el tope de 25 UMA)
 
@@ -108,6 +108,6 @@ Porque tu salario base de cotización está topado en 25 UMA al día ($2,932.75 
 Unos **$26,685.13 de ISR por quincena**, que es más o menos la mitad de los $53,370.26 mensuales. A eso súmale unos $1,215.64 de IMSS por quincena, así que tu depósito quincenal es de unos $67,099.23.
 
 ### ¿Cuándo sube otra vez mi tasa marginal?
-No pronto: el renglón 10 llega hasta $425,641.99, así que tu tasa marginal se queda en 34% hasta ese sueldo. Solo al pasar de $425,642 entras al renglón 11, donde la tasa sube a 35%. Por ejemplo, con $200,000 al mes el ISR es de $56,770.26, con una tasa efectiva de 28.39%, y con $250,000 llega a $73,770.26, con una tasa efectiva de 29.51%. Cada peso extra se grava igual, sin otro salto en el camino.
+No pronto: el renglón 10 llega hasta $425,641.99, así que tu tasa marginal se queda en 34% hasta ese sueldo. Solo al pasar de $425,642 entras al renglón 11, donde la tasa sube a 35%. Por ejemplo, con [$200,000 al mes el ISR es de $56,770.26](/es/blog/cuanto-me-descuentan-de-isr-si-gano-200000-al-mes), con una tasa efectiva de 28.39%, y con $250,000 llega a $73,770.26, con una tasa efectiva de 29.51%. Cada peso extra se grava igual, sin otro salto en el camino.
 
 *Estimaciones con fines de planificación, no asesoría financiera.*
