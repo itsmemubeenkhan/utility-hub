@@ -190,7 +190,7 @@ Not quite, at any down payment level. The $1.6M house is the new frontier at thi
 | 10% ($160,000) | $1,440,000 | $9,101.78 | $500 | $660.00 | $10,261.78 | $1,861.78 over |
 | 20% ($320,000) | $1,280,000 | $8,090.47 | $500 | $0 | $8,590.47 | $190.47 over |
 
-With 20% down, the $1,600,000 home runs only $190.47 a month over the guideline, so it is one salary rung away: roughly a **$368,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,650,000 home with 20% down would need roughly a **$379,000 salary**.
+With 20% down, the $1,600,000 home runs only $190.47 a month over the guideline, so it is one salary rung away: roughly a **$368,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,650,000 home with 20% down would need roughly a **$379,000 salary**. See [what mortgage can I afford on a $370K salary](/blog/what-mortgage-can-i-afford-370k-salary) - the rung where the $1.6M house finally fits by $42.86 a month.
 
 ## If you have other debts
 
