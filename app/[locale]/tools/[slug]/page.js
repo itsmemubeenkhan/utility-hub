@@ -51,6 +51,7 @@ import LoanPayoffTool from '@/components/dev-tools/LoanPayoffTool';
 import SlugGeneratorTool from '@/components/dev-tools/SlugGeneratorTool';
 import RomanNumeralTool from '@/components/dev-tools/RomanNumeralTool';
 import ClabeValidatorTool from '@/components/dev-tools/ClabeValidatorTool';
+import CurpValidatorTool from '@/components/dev-tools/CurpValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -254,6 +255,8 @@ export default async function ToolPage({ params }) {
             <RomanNumeralTool lang={locale} />
           ) : tool.customComponent.startsWith('clabe-') ? (
             <ClabeValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('curp-') ? (
+            <CurpValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
