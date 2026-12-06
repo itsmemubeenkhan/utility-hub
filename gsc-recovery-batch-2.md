@@ -28,3 +28,20 @@ Batch 1 se koi overlap nahi. Sitemap me kul 184 tool URLs hain; baqi batches isi
 
 - Request Indexing sirf crawl ki guarantee deta hai, indexing ki nahi — batch 1 ki tarah.
 - Is batch ke liye owner ka Google sign-in chahiye hoga (saved password stale hai; owner khud live browser se sign in karega).
+
+## Status — 2026-12-05 19:03 PKT (owner approval par chalaya gaya)
+
+- ✅ emi-calculator — accept (URL Google ko unknown tha)
+- ✅ compound-interest-calculator — accept (Crawled-not-indexed, last crawl 14 Oct)
+- ✅ auto-loan-calculator — accept (Crawled-not-indexed, last crawl 16 Oct)
+- ⏳ credit-card-payoff-calculator — QUOTA hit, submit NAHI hua
+- ⏳ budget-calculator — try hi nahi hua (quota)
+- ⏳ retirement-savings-calculator — try hi nahi hua (quota)
+- ⏳ ES calculadora-de-hipoteca — try hi nahi hua (quota)
+- ⏳ ES calculadora-de-salario — try hi nahi hua (quota)
+
+Daily quota khatam (batch 1 ke 8 + batch 2 ke 3 = aaj 11 requests). Baqi 5 kal quota reset ke baad.
+
+## Status — 2026-12-06 10:22 PKT (daily shift check)
+
+- GSC session phir signed out hai (browser check 10:22 PKT: dono accounts "Signed out"). Baqi 5 URLs (credit-card-payoff, budget, retirement-savings, ES hipoteca, ES salario) abhi bhi owner ke sign-in ka intezar kar rahe hain - quota aaj reset ho chuka hai, sign-in hote hi submit ho sakte hain.

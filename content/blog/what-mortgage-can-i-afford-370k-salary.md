@@ -202,7 +202,7 @@ Not quite, at any down payment level. The $1.65M house is the new frontier at th
 | 10% ($165,000) | $1,485,000 | $9,386.21 | $500 | $680.62 | $10,566.84 | $1,933.50 over |
 | 20% ($330,000) | $1,320,000 | $8,343.30 | $500 | $0 | $8,843.30 | $209.96 over |
 
-With 20% down, the $1,650,000 home runs only $209.96 a month over the guideline, so it is one salary rung away: roughly a **$379,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,700,000 home with 20% down would need roughly a **$390,000 salary**.
+With 20% down, the $1,650,000 home runs only $209.96 a month over the guideline, so it is one salary rung away: roughly a **$379,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,700,000 home with 20% down would need roughly a **$390,000 salary**. Update: on a $380K salary the $1.65M house fits by $23.37 a month - see [what mortgage can I afford on a $380K salary](/blog/what-mortgage-can-i-afford-380k-salary).
 
 ## If you have other debts
 
