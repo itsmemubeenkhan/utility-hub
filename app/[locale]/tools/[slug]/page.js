@@ -53,6 +53,7 @@ import RomanNumeralTool from '@/components/dev-tools/RomanNumeralTool';
 import ClabeValidatorTool from '@/components/dev-tools/ClabeValidatorTool';
 import CurpValidatorTool from '@/components/dev-tools/CurpValidatorTool';
 import RfcValidatorTool from '@/components/dev-tools/RfcValidatorTool';
+import OrcidValidatorTool from '@/components/dev-tools/OrcidValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -260,6 +261,8 @@ export default async function ToolPage({ params }) {
             <CurpValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('rfc-') ? (
             <RfcValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('orcid-') ? (
+            <OrcidValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
