@@ -214,7 +214,7 @@ Not quite, at any down payment level. The $1.7M house is the new frontier at thi
 | 10% ($170,000) | $1,530,000 | $9,670.64 | $500 | $701.25 | $10,871.89 | $2,005.22 over |
 | 20% ($340,000) | $1,360,000 | $8,596.13 | $500 | $0 | $9,096.13 | $229.46 over |
 
-With 20% down, the $1,700,000 home runs only $229.46 a month over the guideline, so it is one salary rung away: roughly a **$390,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,750,000 home with 20% down would need roughly a **$401,000 salary**.
+With 20% down, the $1,700,000 home runs only $229.46 a month over the guideline, so it is one salary rung away: roughly a **[$390,000 salary](/blog/what-mortgage-can-i-afford-390k-salary)** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,750,000 home with 20% down would need roughly a **$401,000 salary**.
 
 ## If you have other debts
 
