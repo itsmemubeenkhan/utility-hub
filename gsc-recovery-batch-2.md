@@ -51,3 +51,15 @@ Daily quota khatam (batch 1 ke 8 + batch 2 ke 3 = aaj 11 requests). Baqi 5 kal q
 - GSC sign-in abhi bhi pending: browser ne search.google.com/search-console khola, account mubeen.khan208@gmail.com select kiya, lekin page password step par ruka hai ("Hi Mubeen" / Enter your password). Saved password stale hai is liye try nahi kiya — owner khud sign in karega (password + phone tap).
 - 0 of 5 submit hue. Baqi 5 URLs abhi bhi pending hain: credit-card-payoff, budget, retirement-savings, ES hipoteca, ES salario.
 - Sign-in hote hi dobara run karna hoga; quota aaj reset hai.
+
+## Status — 2026-12-08 09:23–09:26 PKT (batch 2 COMPLETE ✅)
+
+- GSC session ALIVE (25-day block ended — session already signed in as Mubeen Khan, no sign-in attempt needed).
+- Baqi 5/5 ACCEPTED via URL Inspection ("Indexing requested — added to a priority crawl queue"), no quota error:
+  - ✅ credit-card-payoff-calculator — Crawled-not-indexed, last crawl 16 Oct 2026
+  - ✅ budget-calculator — Crawled-not-indexed, last crawl 5 Nov 2026
+  - ✅ retirement-savings-calculator — Crawled-not-indexed, last crawl 5 Oct 2026
+  - ✅ ES calculadora-de-hipoteca — Crawled-not-indexed, last crawl 2 Oct 2026
+  - ✅ ES calculadora-de-salario — Crawled-not-indexed, last crawl 4 Oct 2026
+- Batch 2 now 8/8 COMPLETE. GSC queue 82 → 77 URLs.
+- Note: har URL par "No referring sitemaps detected" dikha (sitemap re-read Dec 5, discovered 396) — agli alive session me dobara check karna; agar barqarar raha to sitemap structure dekhni hai.

@@ -226,7 +226,7 @@ Not quite, at any down payment level. The $1.75M house is the new frontier at th
 | 10% ($175,000) | $1,575,000 | $9,955.07 | $500 | $721.88 | $11,176.95 | $2,076.95 over |
 | 20% ($350,000) | $1,400,000 | $8,848.95 | $500 | $0 | $9,348.95 | $248.95 over |
 
-With 20% down, the $1,750,000 home runs only $248.95 a month over the guideline, so it is one salary rung away: roughly a **$401,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,800,000 home with 20% down would need roughly a **$412,000 salary**.
+With 20% down, the $1,750,000 home runs only $248.95 a month over the guideline, so it is one salary rung away: roughly a **$401,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,800,000 home with 20% down would need roughly a **$412,000 salary**. The next rung up is here: [what mortgage can I afford on a $400K salary](/blog/what-mortgage-can-i-afford-400k-salary) - same math, $1,398K-$1,477K range, where the $1.35M house finally fits with FHA.
 
 ## If you have other debts
 
