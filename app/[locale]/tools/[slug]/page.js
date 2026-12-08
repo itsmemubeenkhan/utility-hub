@@ -54,6 +54,7 @@ import ClabeValidatorTool from '@/components/dev-tools/ClabeValidatorTool';
 import CurpValidatorTool from '@/components/dev-tools/CurpValidatorTool';
 import RfcValidatorTool from '@/components/dev-tools/RfcValidatorTool';
 import OrcidValidatorTool from '@/components/dev-tools/OrcidValidatorTool';
+import RucValidatorTool from '@/components/dev-tools/RucValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -263,6 +264,8 @@ export default async function ToolPage({ params }) {
             <RfcValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('orcid-') ? (
             <OrcidValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('ruc-') ? (
+            <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
             <UrlTool lang={locale} />
           ) : tool.customComponent.startsWith('diff-') ? (
