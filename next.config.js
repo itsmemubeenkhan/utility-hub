@@ -15,6 +15,19 @@ const nextConfig = {
         destination: 'https://www.theutilityhub.online/:path*',
         permanent: true,
       },
+      // 2026-12-09 SEO: exact-match head-term slugs were 404 (GSC live test).
+      // Redirect them to the real calculators so the URLs resolve + any links
+      // to the generic slugs consolidate onto the live pages.
+      {
+        source: '/tools/loan-calculator',
+        destination: '/tools/loan-payment-calculator',
+        permanent: true,
+      },
+      {
+        source: '/tools/salary-calculator',
+        destination: '/tools/salary-paycheck-calculator',
+        permanent: true,
+      },
     ];
   },
 };
