@@ -238,7 +238,7 @@ Not quite, at any down payment level. The $1.8M house is the new frontier at thi
 | 10% ($180,000) | $1,620,000 | $10,239.50 | $500 | $742.50 | $11,482.00 | $1,915.34 over |
 | 20% ($360,000) | $1,440,000 | $9,101.78 | $500 | $0 | $9,601.78 | $35.11 over |
 
-With 20% down, the $1,800,000 home runs only $35.11 a month over the guideline, so it is one salary rung away: roughly a **$412,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,850,000 home with 20% down would need roughly a **$422,000 salary**.
+With 20% down, the $1,800,000 home runs only $35.11 a month over the guideline, so it is one salary rung away: roughly a **$412,000 salary** clears it. A slightly lower rate, a cheaper tax bill, or a bigger down payment can close that gap sooner. A $1,850,000 home with 20% down would need roughly a **$422,000 salary**. The next rung is live: [what mortgage can I afford on a $420K salary](/blog/what-mortgage-can-i-afford-420k-salary) - the $1.8M house now fits by $198.22 a month with 20% down.
 
 ## Can you afford a $1,850,000 house on a $410K salary?
 
@@ -358,5 +358,7 @@ On $410K, your housing budget is **$4,415.38 per paycheck** ($15,769.23 gross pe
 No. The back-end cap with $1,500 in debts is $10,800 a month, still above your $9,566.67 front-end budget, so your borrowing power stays at about **$1,434,000**. Debts only start shrinking it once they pass about $2,733 a month.
 
 Wondering what the rung below looks like? See [what mortgage can I afford on a $400K salary](/blog/what-mortgage-can-i-afford-400k-salary) - same math, $1,398K-$1,477K range, where a $1.35M house fit with FHA by only $1.97 a month and the $1.75M house was still $15.62 a month out of reach.
+
+The next rung up is live too: [what mortgage can I afford on a $420K salary](/blog/what-mortgage-can-i-afford-420k-salary) - the $1.8M house finally fits with 20% down, and the $1.85M house is the new frontier at $54.61 a month over.
 
 *Estimates for planning only, not financial advice. Actual approval depends on your lender.*
