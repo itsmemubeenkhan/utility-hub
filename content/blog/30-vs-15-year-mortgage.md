@@ -18,7 +18,7 @@ Assume a 30-year rate of 6.5% and a 15-year rate of 5.75% (15-year rates typical
 | Total interest | $510,178 | $197,895 |
 | Payoff | Year 30 | Year 15 |
 
-The 15-year mortgage costs **$793 more per month** but saves **$312,283 in interest** and frees you from the payment 15 years sooner. That is the entire tradeoff in one table.
+The 15-year mortgage costs **$793 more per month** but saves **$312,283 in interest** and frees you from the payment 15 years sooner. That is the entire tradeoff in one table. To run your own numbers on any loan amount, rate or term, use the [loan payment calculator](/tools/loan-payment-calculator) — it breaks every payment into principal and interest so you can see exactly what the shorter term saves you.
 
 ## What the 15-year buys you (besides savings)
 

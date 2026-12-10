@@ -54,7 +54,7 @@ Health insurance ($75) should match the premium you enrolled for, and the 401(k)
 
 **Gross − total deductions = net pay.** $2,225.00 − $690.21 = **$1,534.79**, and that net should equal the deposit that hit your account, to the cent.
 
-One more useful number: the effective deduction rate, $690.21 ÷ $2,225 = **31.02%**. Knowing yours explains why a $2,225 gross paycheck "feels like" a $1,535 one, and it is the honest figure to use when comparing job offers. For what every field on the stub means, see [what information is on a pay stub](/blog/what-information-is-on-a-pay-stub); for the document itself versus the money, see [pay stub vs pay check](/blog/pay-stub-vs-paycheck).
+One more useful number: the effective deduction rate, $690.21 ÷ $2,225 = **31.02%**. Knowing yours explains why a $2,225 gross paycheck "feels like" a $1,535 one, and it is the honest figure to use when comparing job offers. To check what your own paycheck should be before it arrives, run your salary through the [paycheck calculator](/tools/salary-paycheck-calculator) — it estimates take-home pay after federal tax, FICA and your state. For what every field on the stub means, see [what information is on a pay stub](/blog/what-information-is-on-a-pay-stub); for the document itself versus the money, see [pay stub vs pay check](/blog/pay-stub-vs-paycheck).
 
 ## Reading the YTD columns
 
