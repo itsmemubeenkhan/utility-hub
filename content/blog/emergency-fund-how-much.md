@@ -49,6 +49,6 @@ Use it for true emergencies: job loss, medical bills, essential car or home repa
 
 ## The bottom line
 
-Calculate your monthly essentials, multiply by the months that fit your job security, park it in a high-yield savings account, and automate the building. It is the least exciting and most important money you will ever save. Estimate your monthly essentials with our [budget calculator](/tools/budget-calculator) and see what your savings could earn in our [savings goal calculator](/tools/savings-goal-calculator).
+Calculate your monthly essentials, multiply by the months that fit your job security, park it in a high-yield savings account, and automate the building. It is the least exciting and most important money you will ever save. Size your target with our [emergency fund calculator](/tools/emergency-fund-calculator), estimate your monthly essentials with our [budget calculator](/tools/budget-calculator), and see what your savings could earn in our [savings goal calculator](/tools/savings-goal-calculator).
 
 *Estimates for planning only, not financial advice.*

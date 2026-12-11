@@ -33,6 +33,6 @@ Pure math ignores real factors that matter:
 
 ## Run your scenario
 
-The honest answer is always "it depends on your numbers." Model the buying side with our [mortgage calculator](/tools/mortgage-calculator) (include taxes, insurance, PMI - see [what PMI costs](/blog/what-is-pmi-how-to-avoid)), then check what price fits your income with the [home affordability calculator](/tools/home-affordability-calculator). Compare that monthly cost to local rents, and be honest about how long you will stay.
+The honest answer is always "it depends on your numbers." Run your rent, home price, down payment and how long you plan to stay through our [rent vs buy calculator](/tools/rent-vs-buy-calculator) to see which side wins over your time horizon. Model the buying side with our [mortgage calculator](/tools/mortgage-calculator) (include taxes, insurance, PMI - see [what PMI costs](/blog/what-is-pmi-how-to-avoid)), then check what price fits your income with the [home affordability calculator](/tools/home-affordability-calculator). Compare that monthly cost to local rents, and be honest about how long you will stay.
 
 *Estimates for planning only, not financial advice. Local tax rates, HOA fees and market conditions change the math significantly.*
