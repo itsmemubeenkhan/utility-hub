@@ -48,6 +48,6 @@ A 25-year-old saving 15% will almost always beat a 35-year-old saving 20%, even 
 
 ## The bottom line
 
-Check where you stand against the age benchmarks, then focus on the one lever that matters: your savings rate. Automate it, increase it 1% a year, and let compounding work. Use our [retirement savings calculator](/tools/retirement-savings-calculator) to project your own trajectory, and our [compound interest calculator](/tools/compound-interest-calculator) to see what an extra few years of saving is worth.
+Check where you stand against the age benchmarks, then focus on the one lever that matters: your savings rate. Automate it, increase it 1% a year, and let compounding work. Use our [retirement savings calculator](/tools/retirement-savings-calculator) to project your own trajectory, our [401(k) calculator](/tools/401k-calculator) to model contributions plus employer match, and our [compound interest calculator](/tools/compound-interest-calculator) to see what an extra few years of saving is worth.
 
 *Estimates for planning only, not financial advice.*

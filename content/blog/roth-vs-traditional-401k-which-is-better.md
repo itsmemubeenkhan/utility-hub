@@ -55,7 +55,7 @@ The traditional contribution "costs" you only $390 of spending money because the
 4. **Expect a pension or big rental income in retirement? Lean Roth.** Income that fills your lower brackets in retirement pushes 401(k) withdrawals into higher ones.
 5. **Not sure? Split it.** There is no rule against holding both. Hedging across tax treatments is a legitimate strategy when the future is uncertain.
 
-Whichever you choose, the amount you save matters more than the account type. A 15% savings rate in the "wrong" account beats a 6% rate in the "right" one every time. If you have not set a target yet, [how much you need to retire](/blog/how-much-do-i-need-to-retire) walks through the math, and if you are choosing between extra 401(k) contributions and killing debt, read [pay off debt or invest](/blog/pay-off-debt-or-invest) first.
+Whichever you choose, the amount you save matters more than the account type. A 15% savings rate in the "wrong" account beats a 6% rate in the "right" one every time. Project your balance at retirement, including your employer match, with our [401(k) calculator](/tools/401k-calculator). If you have not set a target yet, [how much you need to retire](/blog/how-much-do-i-need-to-retire) walks through the math, and if you are choosing between extra 401(k) contributions and killing debt, read [pay off debt or invest](/blog/pay-off-debt-or-invest) first.
 
 ## FAQ
 
