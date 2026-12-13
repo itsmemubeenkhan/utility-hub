@@ -59,6 +59,7 @@ import PyRucValidatorTool from '@/components/dev-tools/PyRucValidatorTool';
 import VeRifValidatorTool from '@/components/dev-tools/VeRifValidatorTool';
 import UyRutValidatorTool from '@/components/dev-tools/UyRutValidatorTool';
 import GtNitValidatorTool from '@/components/dev-tools/GtNitValidatorTool';
+import DoRncValidatorTool from '@/components/dev-tools/DoRncValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -276,6 +277,8 @@ export default async function ToolPage({ params }) {
             <UyRutValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('gt-nit-') ? (
             <GtNitValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('do-rnc-') ? (
+            <DoRncValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
