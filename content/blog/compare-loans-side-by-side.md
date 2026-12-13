@@ -77,7 +77,7 @@ Write down APR, term, monthly payment and total cost for each offer, then compar
 Usually not. In the example above, a $20,000 loan at 9.0% over 60 months has a $415.17 payment versus $483.58 for the 7.5% / 48-month offer, but costs **$1,698 more in total interest**. Lower payments typically mean longer terms and more interest.
 
 ### Should I compare APR or interest rate?
-Compare **APR** when the terms are equal, because APR includes lender fees and is the fairer number. If a quote only shows the plain interest rate, add the fees yourself: total cost = payment × term + fees. Read [APR vs APY](/blog/apr-vs-apy-difference) for the full distinction.
+Compare **APR** when the terms are equal, because APR includes lender fees and is the fairer number. If a quote only shows the plain interest rate, add the fees yourself: total cost = payment × term + fees. Read [APR vs APY](/blog/apr-vs-apy-difference) for the full distinction, or convert a quoted rate with our [APR to APY converter](/tools/apr-apy-converter).
 
 ### How much does 1% of APR change the cost?
 On a $30,000 loan over 5 years, each point of APR is worth about **$855** in total interest (6.5% vs 8.5% is a $1,711 difference). On bigger balances or longer terms the number grows fast - always compute your exact figures instead of guessing.

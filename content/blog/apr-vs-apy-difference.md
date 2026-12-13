@@ -42,6 +42,6 @@ Memory trick: **APR = A Price to Repay. APY = A Profit to You.**
 
 ## The bottom line
 
-Borrowing? Look at APR, lower wins. Saving? Look at APY, higher wins. Never compare one against the other. Run loan costs through our [loan payment calculator](/tools/loan-payment-calculator) or [mortgage calculator](/tools/mortgage-calculator), and project savings growth with our [compound interest calculator](/tools/compound-interest-calculator).
+Borrowing? Look at APR, lower wins. Saving? Look at APY, higher wins. Never compare one against the other. Run loan costs through our [loan payment calculator](/tools/loan-payment-calculator) or [mortgage calculator](/tools/mortgage-calculator), and project savings growth with our [compound interest calculator](/tools/compound-interest-calculator). To convert any quoted rate to its true annual yield (or back), use our [APR to APY converter](/tools/apr-apy-converter).
 
 *Estimates for planning only, not financial advice.*
