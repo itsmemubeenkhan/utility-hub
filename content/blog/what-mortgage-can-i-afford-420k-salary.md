@@ -369,6 +369,6 @@ On $420K, your housing budget is **$4,523.08 per paycheck** ($16,153.85 gross pe
 ### Does a $1,500 monthly car payment reduce what I can borrow on $420K?
 No. The back-end cap with $1,500 in debts is $11,100 a month, still above your $9,800 front-end budget, so your borrowing power stays at about **$1,471,000**. Debts only start shrinking it once they pass about $2,800 a month.
 
-Wondering what the rung below looks like? See [what mortgage can I afford on a $410K salary](/blog/what-mortgage-can-i-afford-410k-salary) - same math, $1,434K-$1,514K range, where a $1.4M house still missed with FHA by $91.78 a month and the $1.8M house was still $35.11 a month out of reach.
+Wondering what the rung below looks like? See [what mortgage can I afford on a $410K salary](/blog/what-mortgage-can-i-afford-410k-salary) - same math, $1,434K-$1,514K range, where a $1.4M house still missed with FHA by $91.78 a month and the $1.8M house was still $35.11 a month out of reach. One rung up: [what mortgage can I afford on a $430K salary](/blog/what-mortgage-can-i-afford-430k-salary), where the $1.85M house finally fits with 20% down.
 
 *Estimates for planning only, not financial advice. Actual approval depends on your lender.*
