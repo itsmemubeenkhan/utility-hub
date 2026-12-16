@@ -35,7 +35,7 @@ Math is not the whole story:
 - **Sleep-at-night factor.** Some people cannot stand any debt. If being debt-free is worth a slightly lower net worth to you, that is a valid preference, not a mistake.
 - **Cash flow freedom.** Paying off a $300/month car loan frees $300/month of flexibility even if investing would have earned slightly more. Flexibility has real value.
 - **Upcoming mortgage application.** Lenders care about your debt-to-income ratio. Paying down debts before applying can get you approved or get you a better rate, which dwarfs investment returns.
-- **Tax nuances.** Mortgage interest may be deductible; 401(k) contributions reduce taxable income. These tilt the math modestly toward investing in tax-advantaged accounts.
+- **Tax nuances.** Mortgage interest may be deductible; 401(k) contributions reduce taxable income. These tilt the math modestly toward investing in tax-advantaged accounts. The flip side: selling appreciated investments in a taxable account to pay off debt can trigger a tax bill, so run the numbers in our [capital gains tax calculator](/tools/capital-gains-calculator) before you sell.
 
 ## What about "doing both"?
 
