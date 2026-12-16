@@ -124,6 +124,6 @@ Porque tu salario base de cotización está topado en 25 UMA al día ($2,932.75 
 Unos **$45,385.13 de ISR por quincena**, que es más o menos la mitad de los $90,770.26 mensuales. A eso súmale unos $1,215.64 de IMSS por quincena, así que tu depósito quincenal es de unos $103,812.55.
 
 ### ¿Cuándo sube otra vez mi tasa marginal?
-No pronto: el renglón 10 llega hasta $425,641.99, así que tu tasa marginal se queda en 34% hasta ese sueldo. Solo al pasar de $425,642 entras al renglón 11, donde la tasa sube a 35%. Por ejemplo, con $350,000 al mes el ISR es de $107,770.26, con una tasa efectiva de 30.79%, y con $1,100,000 llega a $369,513.84, con una tasa efectiva de 33.59%. Cada peso extra se grava igual, sin otro salto en el camino.
+No pronto: el renglón 10 llega hasta $425,641.99, así que tu tasa marginal se queda en 34% hasta ese sueldo. Solo al pasar de $425,642 entras al renglón 11, donde la tasa sube a 35%. Por ejemplo, con $350,000 al mes el ISR es de $107,770.26, con una tasa efectiva de 30.79%, y con $1,100,000 llega a $369,513.84, con una tasa efectiva de 33.59%. Cada peso extra se grava igual, sin otro salto en el camino. El siguiente escalón está en [cuánto te descuentan de ISR si ganas $310,000 al mes](/es/blog/cuanto-me-descuentan-de-isr-si-gano-310000-al-mes).
 
 *Estimaciones con fines de planificación, no asesoría financiera.*
