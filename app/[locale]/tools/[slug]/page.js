@@ -62,6 +62,7 @@ import GtNitValidatorTool from '@/components/dev-tools/GtNitValidatorTool';
 import DoRncValidatorTool from '@/components/dev-tools/DoRncValidatorTool';
 import NiCedulaValidatorTool from '@/components/dev-tools/NiCedulaValidatorTool';
 import PaCedulaValidatorTool from '@/components/dev-tools/PaCedulaValidatorTool';
+import CrCedulaValidatorTool from '@/components/dev-tools/CrCedulaValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -285,6 +286,8 @@ export default async function ToolPage({ params }) {
             <NiCedulaValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('pa-cedula-') ? (
             <PaCedulaValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('cr-cedula-') ? (
+            <CrCedulaValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
