@@ -40,7 +40,7 @@ Emma contributed one-third as much and ended up with 36% more. Those ten early y
 
 ## What about inflation?
 
-At 3% inflation, $1 million in 30 years buys what ~$412,000 buys today. That is not an argument against investing, it is an argument *for* it, because cash loses to inflation with certainty while invested money has historically outrun it. When planning, subtract ~3% from your nominal return to think in today's dollars.
+At 3% inflation, $1 million in 30 years buys what ~$412,000 buys today. That is not an argument against investing, it is an argument *for* it, because cash loses to inflation with certainty while invested money has historically outrun it. When planning, subtract ~3% from your nominal return to think in today's dollars — or run your own numbers with our [inflation calculator](/tools/inflation-calculator) to see what a future sum will actually buy.
 
 ## How to actually start
 

@@ -31,7 +31,7 @@ The first 10 years build $173k. The *last* 10 years add nearly $700k. Compoundin
 - **30 years may not be enough.** Retiring at 55 means potentially 35–40 years of withdrawals. Many planners now use 3.5% for early retirees.
 - **Healthcare is the wild card.** The 4% studies assume Medicare-age retirees. Pre-65 health insurance can cost $15,000–$25,000/year for a couple - budget it separately.
 - **Spending is not flat.** Research shows spending typically declines in later retirement ("the retirement smile"), but long-term care costs can spike at the end.
-- **Inflation.** 25x in today's dollars is not 25x in 2040 dollars. Your target must grow with prices; investing in assets that outpace inflation is the mechanism.
+- **Inflation.** 25x in today's dollars is not 25x in 2040 dollars. Your target must grow with prices; investing in assets that outpace inflation is the mechanism. Use our [inflation calculator](/tools/inflation-calculator) to convert your target into future dollars before you lock in a number.
 
 ## Build your number
 
