@@ -112,6 +112,6 @@ With $1,000 or $2,000 a month in debts, about **$1,508,000** — the front-end b
 ### How much house can I afford on $430K with 20% down?
 About a **$1.89 million home**: a $1,508,000 loan buys about $1,885,000 with 20% down, and a $1,850,000 home costs $9,854.61 a month including taxes and insurance, $178.73 under the 28% guideline.
 
-Wondering what the rung below looks like? See [what mortgage can I afford on a $420K salary](/blog/what-mortgage-can-i-afford-420k-salary) — same math, $1,471K-$1,550K range, where the $1.85M house was still $54.61 a month out of reach.
+Wondering what the rung below looks like? See [what mortgage can I afford on a $420K salary](/blog/what-mortgage-can-i-afford-420k-salary) — same math, $1,471K-$1,550K range, where the $1.85M house was still $54.61 a month out of reach. One rung up: [what mortgage can I afford on a $440K salary](/blog/what-mortgage-can-i-afford-440k-salary), where the $1.9M house finally fits with 20% down.
 
 *Estimates for planning only, not financial advice. Actual approval depends on your lender.*
