@@ -29,7 +29,7 @@ The 15-year mortgage costs **$793 more per month** but saves **$312,283 in inter
 ## What it costs you
 
 - **Flexibility.** That extra $793/month is locked in. Lose your job or face a big repair bill, and there is no dialing the payment down.
-- **Opportunity cost.** $793/month invested at 7% for 15 years grows to roughly **$250,000**. If your mortgage rate is well below your expected investment return, the 30-year loan plus investing the difference can win on net worth.
+- **Opportunity cost.** $793/month invested at 7% for 15 years grows to roughly **$250,000**. If your mortgage rate is well below your expected investment return, the 30-year loan plus investing the difference can win on [net worth](/tools/net-worth-calculator).
 - **Liquidity.** Extra equity is not an emergency fund. Money trapped in home equity cannot cover a layoff without a HELOC or sale.
 
 ## The hybrid: 30-year loan, 15-year behavior
