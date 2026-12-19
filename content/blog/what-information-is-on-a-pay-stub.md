@@ -85,7 +85,7 @@ Two common gaps confuse people. First, your **employer-side costs** (the FICA ma
 4. Is net pay gross minus total deductions?
 5. Did YTD gross rise by exactly this period's gross?
 
-For how the pay itself compares with your salary over a year, our [free paycheck stub generator guide](/blog/free-paycheck-stub-generator) shows how stubs are used as income records.
+For how the pay itself compares with your salary over a year, our [free paycheck stub generator guide](/blog/free-paycheck-stub-generator) shows how stubs are used as income records. If you are salaried and want the hourly equivalent behind the regular-hours line, our [salary to hourly calculator](/tools/salary-to-hourly-calculator) converts an annual salary into an hourly rate.
 
 ## FAQ
 

@@ -10,7 +10,7 @@ If you need proof of income for a rental application, a loan, or your own record
 
 ## What a pay stub generator actually does
 
-A paystub generator takes your employer and employee details, pay period, hours or salary, and deductions, then formats them as a standard pay stub: gross pay, each deduction, net pay, and year-to-date totals. It does not verify your income and it does not pay you. Its only job is arithmetic and formatting, which is why the numbers you type in matter so much. Use our [free pay stub generator](/tools/pay-stub-generator) to build one, then check every line against the worked example below before you send it anywhere.
+A paystub generator takes your employer and employee details, pay period, hours or salary, and deductions, then formats them as a standard pay stub: gross pay, each deduction, net pay, and year-to-date totals. It does not verify your income and it does not pay you. Its only job is arithmetic and formatting, which is why the numbers you type in matter so much. Use our [free pay stub generator](/tools/pay-stub-generator) to build one, then check every line against the worked example below before you send it anywhere. If you only know your annual salary, convert it to an hourly rate first with our [salary to hourly calculator](/tools/salary-to-hourly-calculator).
 
 ## Worked example: $25 an hour, paid biweekly
 
