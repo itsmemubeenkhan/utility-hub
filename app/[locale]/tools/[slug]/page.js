@@ -65,6 +65,7 @@ import PaCedulaValidatorTool from '@/components/dev-tools/PaCedulaValidatorTool'
 import CrCedulaValidatorTool from '@/components/dev-tools/CrCedulaValidatorTool';
 import SvDuiValidatorTool from '@/components/dev-tools/SvDuiValidatorTool';
 import HnDniValidatorTool from '@/components/dev-tools/HnDniValidatorTool';
+import CuCarnetValidatorTool from '@/components/dev-tools/CuCarnetValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -294,6 +295,8 @@ export default async function ToolPage({ params }) {
             <SvDuiValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('hn-dni-') ? (
             <HnDniValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('cu-carnet-') ? (
+            <CuCarnetValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
