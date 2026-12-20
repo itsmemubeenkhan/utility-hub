@@ -49,6 +49,6 @@ At 3% inflation, $1 million in 30 years buys what ~$412,000 buys today. That is 
 - Use low-cost index funds; fees compound against you exactly like returns compound for you.
 - Increase contributions 1% each year, you will not feel it, but compounding will.
 
-See it yourself: our [compound interest calculator](/tools/compound-interest-calculator) lets you change the start year, contributions and return to watch the curve bend. And when you eventually sell, remember the profit is not all yours: how long you held the investment decides the tax rate, which you can estimate with our [capital gains tax calculator](/tools/capital-gains-calculator).
+See it yourself: our [compound interest calculator](/tools/compound-interest-calculator) lets you change the start year, contributions and return to watch the curve bend. To check an investment you already hold, our [ROI calculator](/tools/roi-calculator) turns its start and end values into a total and annualized return. And when you eventually sell, remember the profit is not all yours: how long you held the investment decides the tax rate, which you can estimate with our [capital gains tax calculator](/tools/capital-gains-calculator).
 
 *Estimates for planning only, not financial or investment advice. Market returns are not guaranteed.*

@@ -43,6 +43,6 @@ Splitting extra money between debt payoff and investing is the most popular answ
 
 ## The bottom line
 
-Above 8%: kill the debt. Below 5%: invest. Between: follow your gut, but never skip the employer match. Use our [debt payoff calculator](/tools/debt-payoff-calculator) to see your debt-free date, and our [compound interest calculator](/tools/compound-interest-calculator) to see what investing those same dollars could grow into.
+Above 8%: kill the debt. Below 5%: invest. Between: follow your gut, but never skip the employer match. Use our [debt payoff calculator](/tools/debt-payoff-calculator) to see your debt-free date, and our [compound interest calculator](/tools/compound-interest-calculator) to see what investing those same dollars could grow into. If you already hold an investment, our [ROI calculator](/tools/roi-calculator) shows its total and annualized return, which is the fair number to compare against the guaranteed return of paying off debt.
 
 *Estimates for planning only, not financial advice.*
