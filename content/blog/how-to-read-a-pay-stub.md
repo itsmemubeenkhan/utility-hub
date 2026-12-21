@@ -32,7 +32,7 @@ Check the pay period dates, your name, and the pay date first. A stub for the wr
 
 ## Step 2: Rebuild gross pay yourself
 
-Do not trust the printed gross; rebuild it. Regular hours times rate, plus overtime hours times 1.5 times rate: 80 × $25 = $2,000, and 6 × $37.50 = $225, totaling $2,225. If your own rebuild differs from the stub, the error is in hours, rate or the overtime multiplier, and it is much easier to fix in the same pay cycle. If you are salaried, gross should equal your annual salary divided by the number of periods: a $65,000 salary paid biweekly is $2,500 per stub.
+Do not trust the printed gross; rebuild it. Regular hours times rate, plus overtime hours times 1.5 times rate: 80 × $25 = $2,000, and 6 × $37.50 = $225, totaling $2,225. Run your own hours through the [overtime pay calculator](/tools/overtime-calculator) to check the time-and-a-half line before you compare it with the stub. If your own rebuild differs from the stub, the error is in hours, rate or the overtime multiplier, and it is much easier to fix in the same pay cycle. If you are salaried, gross should equal your annual salary divided by the number of periods: a $65,000 salary paid biweekly is $2,500 per stub.
 
 ## Step 3: Follow the FICA lines (the fixed math)
 

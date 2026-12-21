@@ -56,7 +56,7 @@ If your stub's YTD gross does not equal gross-per-period times periods worked, a
 
 ## Overtime changes the gross, not the formula
 
-At $20 an hour with 5 overtime hours in a week, overtime pays time-and-a-half ($30 an hour): 40 regular hours give $800, plus 5 overtime hours give $150, for a **$950** weekly gross. Over a biweekly period with two such weeks, gross is **$1,900**, and FICA on that period is $1,900 x 0.0765 = **$145.35**. The stub must show regular and overtime hours on separate lines, or the gross cannot be verified.
+At $20 an hour with 5 overtime hours in a week, overtime pays time-and-a-half ($30 an hour): 40 regular hours give $800, plus 5 overtime hours give $150, for a **$950** weekly gross. The [overtime pay calculator](/tools/overtime-calculator) does this split for any rate, hours and multiplier, including double-time. Over a biweekly period with two such weeks, gross is **$1,900**, and FICA on that period is $1,900 x 0.0765 = **$145.35**. The stub must show regular and overtime hours on separate lines, or the gross cannot be verified.
 
 ## If you are self-employed
 
