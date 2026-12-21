@@ -67,6 +67,7 @@ import SvDuiValidatorTool from '@/components/dev-tools/SvDuiValidatorTool';
 import HnDniValidatorTool from '@/components/dev-tools/HnDniValidatorTool';
 import CuCarnetValidatorTool from '@/components/dev-tools/CuCarnetValidatorTool';
 import BoCiValidatorTool from '@/components/dev-tools/BoCiValidatorTool';
+import GhGhanaValidatorTool from '@/components/dev-tools/GhGhanaValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -300,6 +301,8 @@ export default async function ToolPage({ params }) {
             <CuCarnetValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('bo-ci-') ? (
             <BoCiValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('gh-ghana-') ? (
+            <GhGhanaValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
