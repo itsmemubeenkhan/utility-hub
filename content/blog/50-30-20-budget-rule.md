@@ -43,6 +43,6 @@ The rule assumes a middle-class, average-cost life. Reality varies:
 
 ## Start with your paycheck
 
-The rule only works on real numbers. Our [salary paycheck calculator](/tools/salary-paycheck-calculator) shows your actual take-home after taxes, and the [savings goal calculator](/tools/savings-goal-calculator) turns a target - emergency fund, down payment, vacation - into a monthly number.
+The rule only works on real numbers. Our [salary paycheck calculator](/tools/salary-paycheck-calculator) shows your actual take-home after taxes, and the [savings goal calculator](/tools/savings-goal-calculator) turns a target - emergency fund, down payment, vacation - into a monthly number. If there is nothing left before the next payday, run the [paycheck-to-paycheck calculator](/tools/paycheck-to-paycheck-calculator) first to see exactly where the month runs dry.
 
 *Estimates for planning only, not financial advice. Percentages apply to after-tax income for the strictest version of the rule.*

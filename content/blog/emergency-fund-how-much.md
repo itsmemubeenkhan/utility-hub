@@ -37,7 +37,7 @@ Keep it at a **different bank** from your checking account if you lack disciplin
 
 $21,000 sounds impossible from zero. Build it in layers:
 
-1. **Starter: $1,000.** Sell stuff, pause subscriptions, redirect every spare dollar. This covers the flat tire and the ER copay, the emergencies that otherwise become credit card debt.
+1. **Starter: $1,000.** Sell stuff, pause subscriptions, redirect every spare dollar. This covers the flat tire and the ER copay, the emergencies that otherwise become credit card debt. If every paycheck is already spoken for, the [paycheck-to-paycheck calculator](/tools/paycheck-to-paycheck-calculator) shows how much room you actually have to start.
 2. **One month of expenses.** Automate a transfer on payday, even $100/month. Treat it like a bill.
 3. **Full target.** Redirect windfalls: tax refunds, bonuses, raises. Bank half of every raise until the fund is full.
 
