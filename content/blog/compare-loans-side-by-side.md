@@ -64,7 +64,7 @@ Once you have picked the cheaper offer, check how fast you could kill it. Add $1
 2. Multiply payment × term, add fees: that is each offer's total cost.
 3. Pick the lower total cost, not the lower payment.
 4. Check prepayment terms and the break-even on any points or fees.
-5. Model your real offer in the [loan comparison calculator](/tools/loan-comparison-calculator) before signing.
+5. Model your real offer in the [loan comparison calculator](/tools/loan-comparison-calculator) before signing, then check the exact finish line with the [loan payoff date calculator](/tools/loan-payoff-date-calculator).
 
 Before borrowing for the first time, it helps to see where interest goes over a loan's life - see [how much interest you will pay on a personal loan](/blog/how-much-interest-will-you-pay-on-a-personal-loan) for the amortization breakdown.
 
