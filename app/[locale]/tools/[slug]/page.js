@@ -69,6 +69,7 @@ import CuCarnetValidatorTool from '@/components/dev-tools/CuCarnetValidatorTool'
 import BoCiValidatorTool from '@/components/dev-tools/BoCiValidatorTool';
 import GhGhanaValidatorTool from '@/components/dev-tools/GhGhanaValidatorTool';
 import KeKraValidatorTool from '@/components/dev-tools/KeKraValidatorTool';
+import ZaSarsValidatorTool from '@/components/dev-tools/ZaSarsValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -306,6 +307,8 @@ export default async function ToolPage({ params }) {
             <GhGhanaValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ke-kra-') ? (
             <KeKraValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('za-sars-') ? (
+            <ZaSarsValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
