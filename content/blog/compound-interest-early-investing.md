@@ -30,7 +30,7 @@ Two investors each earn 8% annually:
 
 At 65: Emma has ~**$1,015,000**. Liam has ~**$745,000**.
 
-Emma contributed one-third as much and ended up with 36% more. Those ten early years, when the amounts looked embarrassingly small, did the heaviest lifting, because every dollar then compounded for 30–40 years.
+Emma contributed one-third as much and ended up with 36% more. Those ten early years, when the amounts looked embarrassingly small, did the heaviest lifting, because every dollar then compounded for 30–40 years. The same logic is why saving for a child's college fund from birth beats starting in high school: our [college savings calculator](/tools/college-savings-calculator) projects future tuition costs and the monthly amount needed to cover them.
 
 ## The three levers, ranked
 

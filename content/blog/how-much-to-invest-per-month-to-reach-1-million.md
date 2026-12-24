@@ -50,7 +50,7 @@ One practical order of operations: clear high-interest debt first, since a credi
 - **Starting at 25:** $381 a month reaches $1 million by 65 at 7%. If that is too much, start with whatever you can, even $100, and raise it by 1% of pay each year.
 - **Starting at 35:** you need about $820 a month. A maxed Roth IRA ($7,000 a year in 2026, or $583 a month) plus a workplace plan gets you most of the way there.
 
-The uncomfortable truth is that the monthly number rises with every year you delay, and the comfortable truth is that it is smaller than most people expect if you start now. Pick the row that matches your horizon, automate that amount, and let compounding do the heavy lifting.
+The uncomfortable truth is that the monthly number rises with every year you delay, and the comfortable truth is that it is smaller than most people expect if you start now. Pick the row that matches your horizon, automate that amount, and let compounding do the heavy lifting. For a shorter-horizon goal with a fixed deadline, like tuition, the [college savings calculator](/tools/college-savings-calculator) works backwards from projected future costs to the monthly savings required.
 
 ## FAQ
 
