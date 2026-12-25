@@ -71,6 +71,7 @@ import GhGhanaValidatorTool from '@/components/dev-tools/GhGhanaValidatorTool';
 import KeKraValidatorTool from '@/components/dev-tools/KeKraValidatorTool';
 import ZaSarsValidatorTool from '@/components/dev-tools/ZaSarsValidatorTool';
 import NgTinValidatorTool from '@/components/dev-tools/NgTinValidatorTool';
+import ZwTinValidatorTool from '@/components/dev-tools/ZwTinValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -312,6 +313,8 @@ export default async function ToolPage({ params }) {
             <ZaSarsValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ng-tin-') ? (
             <NgTinValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('zw-tin-') ? (
+            <ZwTinValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
