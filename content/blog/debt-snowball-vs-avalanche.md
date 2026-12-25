@@ -52,6 +52,6 @@ Mathematically, yes, paying the highest rate first always minimizes interest. Bu
 4. **Negotiate rates.** A 0% balance transfer or lower-APR consolidation loan accelerates both methods.
 5. **Celebrate paid-off accounts**, then roll that entire payment into the next target (that "rollover" is what makes both methods snowball).
 
-Plug your own balances into our [debt payoff calculator](/tools/debt-payoff-calculator) to get your exact debt-free date, then pick the method you will actually finish. For a single loan, the [loan payoff date calculator](/tools/loan-payoff-date-calculator) shows how extra payments move your payoff date earlier.
+Plug your own balances into our [debt payoff calculator](/tools/debt-payoff-calculator) to get your exact debt-free date, then pick the method you will actually finish. If one card is the whole problem, the [credit card payoff calculator](/tools/credit-card-payoff-calculator) shows exactly how long that balance takes to clear at any monthly payment. For a single loan, the [loan payoff date calculator](/tools/loan-payoff-date-calculator) shows how extra payments move your payoff date earlier.
 
 *Estimates for planning only, not financial advice.*
