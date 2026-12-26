@@ -78,7 +78,7 @@ If your loan charges 9% and your investments might earn 7%, the math favors kill
 No. APR is the annual rate (a percentage). Total interest is the actual dollars you'll pay over the whole loan. Two loans with the same APR can have very different total interest if their terms differ.
 
 ### Does paying biweekly instead of monthly save interest?
-Yes, a bit. Paying half every two weeks equals 13 monthly payments a year instead of 12. That extra payment cuts principal and total interest. Same trick works on mortgages.
+Yes, a bit. Paying half every two weeks equals 13 monthly payments a year instead of 12. That extra payment cuts principal and total interest. Same trick works on mortgages - run the numbers in our [biweekly mortgage calculator](/tools/biweekly-mortgage-calculator).
 
 ### Is a higher rate with a shorter term ever better?
 Sometimes. Compare total interest, not just the rate. A 10% loan for 3 years can cost less total interest than an 8% loan for 6 years. The comparison calculator makes it obvious.
@@ -87,6 +87,6 @@ Sometimes. Compare total interest, not just the rate. A 10% loan for 3 years can
 Most US personal and auto loans have no prepayment penalty, but check your contract. Mortgages almost never do these days.
 
 ### What is an amortization schedule?
-The month-by-month table showing how much of each payment goes to interest vs principal. Early on it's mostly interest; near the end it's mostly principal. Our loan calculator generates one free.
+The month-by-month table showing how much of each payment goes to interest vs principal. Early on it's mostly interest; near the end it's mostly principal. Our loan calculator generates one free, and the [EMI calculator](/tools/emi-calculator) shows the fixed monthly installment split for any amortizing loan.
 
 *Estimates for planning only, not financial advice.*
