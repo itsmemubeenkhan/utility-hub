@@ -35,6 +35,6 @@ Credit card minimums are usually 1–2% of the balance. Because the payment shri
 
 ## See your own timeline
 
-Enter your balance, rate and payment in our [credit card payoff calculator](/tools/credit-card-payoff-calculator) to see your exact payoff date and interest. Juggling several debts? The [debt payoff calculator](/tools/debt-payoff-calculator) compares avalanche vs snowball across all of them.
+Enter your balance, rate and payment in our [credit card payoff calculator](/tools/credit-card-payoff-calculator) to see your exact payoff date and interest. Juggling several debts? The [debt payoff calculator](/tools/debt-payoff-calculator) compares avalanche vs snowball across all of them. For a fixed-term loan instead of a revolving balance, the [loan payoff date calculator](/tools/loan-payoff-date-calculator) gives the exact date your last payment lands.
 
 *Estimates for planning only, not financial advice. Minimum payment formulas vary by issuer.*

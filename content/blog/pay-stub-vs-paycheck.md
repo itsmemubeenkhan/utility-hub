@@ -58,7 +58,7 @@ In most states with stub laws, electronic stubs are acceptable if you can view a
 
 ## Which one should you keep?
 
-Keep the **stubs**, ideally every one, for at least three years. They are your evidence for income, hours and deductions if a dispute, loan application or tax question arrives later. The check itself only needs depositing. If your employer only offers a portal, download the PDFs each period; portals disappear when you change jobs. For a primer on generating a records copy of your own figures, see our [free paycheck stub generator guide](/blog/free-paycheck-stub-generator).
+Keep the **stubs**, ideally every one, for at least three years. They are your evidence for income, hours and deductions if a dispute, loan application or tax question arrives later. The check itself only needs depositing. If your employer only offers a portal, download the PDFs each period; portals disappear when you change jobs. For a primer on generating a records copy of your own figures, see our [free paycheck stub generator guide](/blog/free-paycheck-stub-generator). And if you are comparing a salaried offer with hourly work, run the salary through our [salary to hourly calculator](/tools/salary-to-hourly-calculator) so both sides are quoted at the same rate.
 
 ## FAQ
 
