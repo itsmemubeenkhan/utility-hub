@@ -114,6 +114,6 @@ With up to about $3,200 a month in debts, about **$1,693,000** — the front-end
 ### How much house can I afford on $480K with 20% down?
 About a **$2.12 million home**: a $1,693,000 loan buys about $2,116,000 with 20% down, and a $2,100,000 home costs $11,118.74 a month including taxes and insurance, $81.26 under the 28% guideline.
 
-Wondering what the rung below looks like? See [what mortgage can I afford on a $470K salary](/blog/what-mortgage-can-i-afford-470k-salary) — same math, $1,656K-$1,735K range, where the $2.1M house was still $152.08 a month out of reach.
+Wondering what the rung below looks like? See [what mortgage can I afford on a $470K salary](/blog/what-mortgage-can-i-afford-470k-salary) — same math, $1,656K-$1,735K range, where the $2.1M house was still $152.08 a month out of reach. One rung up, [what mortgage can I afford on a $490K salary](/blog/what-mortgage-can-i-afford-490k-salary) puts the $2.15M house inside the budget with 20% down.
 
 *Estimates for planning only, not financial advice. Actual approval depends on your lender.*
