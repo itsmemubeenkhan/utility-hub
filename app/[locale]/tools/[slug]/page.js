@@ -74,6 +74,7 @@ import NgTinValidatorTool from '@/components/dev-tools/NgTinValidatorTool';
 import ZwTinValidatorTool from '@/components/dev-tools/ZwTinValidatorTool';
 import RwTinValidatorTool from '@/components/dev-tools/RwTinValidatorTool';
 import BwTinValidatorTool from '@/components/dev-tools/BwTinValidatorTool';
+import MzNuitValidatorTool from '@/components/dev-tools/MzNuitValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -321,6 +322,8 @@ export default async function ToolPage({ params }) {
             <RwTinValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('bw-tin-') ? (
             <BwTinValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('mz-nuit-') ? (
+            <MzNuitValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
