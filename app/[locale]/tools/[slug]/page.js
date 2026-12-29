@@ -75,6 +75,7 @@ import ZwTinValidatorTool from '@/components/dev-tools/ZwTinValidatorTool';
 import RwTinValidatorTool from '@/components/dev-tools/RwTinValidatorTool';
 import BwTinValidatorTool from '@/components/dev-tools/BwTinValidatorTool';
 import MzNuitValidatorTool from '@/components/dev-tools/MzNuitValidatorTool';
+import MuTanValidatorTool from '@/components/dev-tools/MuTanValidatorTool';
 import ReadabilityTool from '@/components/text-tools/ReadabilityTool';
 import PasswordStrengthTool from '@/components/password/PasswordStrengthTool';
 import JsonLd from '@/components/JsonLd';
@@ -324,6 +325,8 @@ export default async function ToolPage({ params }) {
             <BwTinValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('mz-nuit-') ? (
             <MzNuitValidatorTool lang={locale} />
+          ) : tool.customComponent.startsWith('mu-tan-') ? (
+            <MuTanValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('ruc-') ? (
             <RucValidatorTool lang={locale} />
           ) : tool.customComponent.startsWith('url-') ? (
