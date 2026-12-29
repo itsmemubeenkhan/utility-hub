@@ -67,7 +67,7 @@ Whatever you can sustain, ideally 15% of gross income as a starting rule of thum
 7% a year is a common planning assumption for diversified stocks, roughly reflecting long-run market returns. At 6% over 30 years, $1 million needs $996 a month; at 8% it needs $671 a month. Use 7% for planning and treat the result as an estimate, not a guarantee.
 
 ### Is $1 million enough to retire on?
-It depends on spending and age. A common rule of thumb withdraws 4% a year, which is $40,000 from $1 million, plus Social Security. Many retirees need more, and inflation means $1 million in 40 years buys less than $1 million today. Your personal target may be higher or lower.
+It depends on spending and age. A common rule of thumb withdraws 4% a year, which is $40,000 from $1 million, plus Social Security. Many retirees need more, and [inflation](/tools/inflation-calculator) means $1 million in 40 years buys less than $1 million today. Your personal target may be higher or lower.
 
 ### What if I start investing at 40 or 50?
 Start anyway, with a bigger monthly number. At 7%, $1 million needs $1,920 a month over 20 years. Catch-up contributions after age 50, delaying retirement a few years, and investing windfalls all help close the gap. Starting late and investing $300 a month for 20 years still builds $156,278, far better than $0.

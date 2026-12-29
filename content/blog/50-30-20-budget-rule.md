@@ -24,7 +24,7 @@ $80,000/year is $6,667/month gross (use take-home for strict budgeting, gross fo
 | Wants | 30% | $2,000 |
 | Savings | 20% | $1,333 |
 
-That $1,333/month in savings is $16,000 a year - enough to max a meaningful chunk of retirement accounts while building an emergency fund. See exactly what it compounds into with our [compound interest calculator](/tools/compound-interest-calculator).
+That $1,333/month in savings is $16,000 a year - enough to max a meaningful chunk of retirement accounts while building an [emergency fund](/tools/emergency-fund-calculator). See exactly what it compounds into with our [compound interest calculator](/tools/compound-interest-calculator).
 
 ## When 50/30/20 does not fit
 
