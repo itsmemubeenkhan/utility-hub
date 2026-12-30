@@ -88,7 +88,7 @@ The joint return keeps **$5,530 more** of the same salary, because the wider 10%
 
 ## Maxing your 401(k): $5,170 less federal tax, $60,850 cash in hand
 
-A $23,500 401(k) contribution in 2026 cuts taxable income from $83,900 to $60,400. Federal tax falls from $13,170 to **$8,000** (10% on $12,400 = $1,240, 12% on $38,000 = $4,560, 22% on the remaining $10,000 = $2,200), a saving of **$5,170**. FICA still applies to the full $100,000, so it stays $7,650. Cash take-home after the contribution and taxes is **$60,850** ($5,071 a month), but $23,500 of that missing cash is now invested for retirement, not lost. That trade is why the 401(k) is usually the first lever to pull before worrying about brackets.
+A $23,500 401(k) contribution in 2026 cuts taxable income from $83,900 to $60,400. Federal tax falls from $13,170 to **$8,000** (10% on $12,400 = $1,240, 12% on $38,000 = $4,560, 22% on the remaining $10,000 = $2,200), a saving of **$5,170**. FICA still applies to the full $100,000, so it stays $7,650. Cash take-home after the contribution and taxes is **$60,850** ($5,071 a month), but $23,500 of that missing cash is now invested for retirement, not lost. That trade is why the 401(k) is usually the first lever to pull before worrying about brackets. Model contributions, employer match and growth with our [401(k) calculator](/tools/401k-calculator).
 
 ## Biweekly paycheck estimate
 

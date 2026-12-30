@@ -59,7 +59,7 @@ That is **2.85% of the $300,000 price**, comfortably inside the 2% to 5% range. 
 - **Appraisal, credit report, recording:** effectively fixed. Recording fees are set by the county.
 - **Prepaids:** not fees at all, they are your own future tax and insurance bills collected early. They vary with closing date and local tax rates, not with negotiation.
 
-Seller concessions and lender credits can offset costs too: a lender credit raises your rate slightly in exchange for covering fees, which can make sense if you expect to move or refinance within a few years. Compare the trade-off against a rate buydown using the math in [should I refinance my mortgage](/blog/should-i-refinance-my-mortgage).
+Seller concessions and lender credits can offset costs too: a lender credit raises your rate slightly in exchange for covering fees, which can make sense if you expect to move or refinance within a few years. Compare the trade-off against a rate buydown using the math in [should I refinance my mortgage](/blog/should-i-refinance-my-mortgage). And if you might move within a few years, weigh those upfront costs against renting with our [rent vs buy calculator](/tools/rent-vs-buy-calculator) before you commit.
 
 ## Your Loan Estimate is the early warning
 
